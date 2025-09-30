@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagem Personalizada</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card" id="formCard">
+            <div class="header">
+                <i class="fas fa-heart"></i>
+                <h1>Bem-vindo(a)!</h1>
+                <p>Digite seu nome para receber uma mensagem especial</p>
+            </div>
+            
+            <form id="nameForm" class="form">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="userName" placeholder="Digite seu nome" required>
+                </div>
+                <button type="submit" class="btn">
+                    <span>OK</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+
+        <div class="message-card" id="messageCard" style="display: none;">
+            <div class="message-content">
+                <div class="message-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h2 id="messageTitle"></h2>
+                <p id="messageText"></p>
+                <div class="message-footer">
+                    <button class="btn-secondary" onclick="resetForm()">
+                        <i class="fas fa-refresh"></i>
+                        Nova Mensagem
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="background-animation">
+        <div class="floating-heart">💖</div>
+        <div class="floating-heart">💕</div>
+        <div class="floating-heart">💗</div>
+        <div class="floating-heart">💝</div>
+        <div class="floating-heart">💘</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
